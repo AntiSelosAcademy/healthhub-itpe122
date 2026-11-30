@@ -164,7 +164,7 @@ a {
   margin: 0 auto;
   padding: 5rem 2rem 3rem 2rem;
   gap: 3rem;
-  min-height: calc(100vh - 200px);
+  min-height: calc(100vh - 350px);
 }
 
 .hero-compact {
