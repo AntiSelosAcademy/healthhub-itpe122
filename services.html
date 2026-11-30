@@ -1,44 +1,37 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
   <meta charset="utf-8">
   <link rel="stylesheet" type="text/css" href="style.css">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Services</title>
+  <title>Services | HealthHub</title>
 </head>
 
 <body>
-  <nav class="nav">
+  <nav class="nav" aria-label="Main">
     <!-- Brand Logo -->
     <div class="navbar-logo">
-      <a href="#">HealthHub</a>
+      <a href="home.html">HealthHub</a>
     </div>
 
     <!-- Mobile Hamburger Toggle -->
-    <div class="menu-toggle" id="mobile-menu">
+    <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Toggle menu" aria-controls="nav-links" aria-expanded="false">
       <span class="bar"></span>
       <span class="bar"></span>
       <span class="bar"></span>
-    </div>
+    </button>
 
     <!-- Links -->
     <ul class="nav-links" id="nav-links">
       <li><a href="home.html">Home</a></li>
       <li><a href="about_us.html">About Us</a></li>
-      <li><a href="products.html">Products</a></li>
-      <li><a href="#nav-links" style="color: #000000">Services</a></li>
+      <li><a href="products.html">Pharmacy</a></li>
+      <li><a href="services.html" aria-current="page">Services</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
   </nav>
-  <script>
-    const mobileMenu = document.getElementById('mobile-menu');
-    const navLinks = document.getElementById('nav-links');
-
-    mobileMenu.addEventListener('click', () => {
-      navLinks.classList.toggle('active');
-    });
-  </script>
+  <script src="nav.js" defer></script>
 
   <!-- Services Section -->
   <section class="services-section" id="services">
@@ -64,7 +57,7 @@
         <p class="service-description">
           Comprehensive care and medical support for expectant mothers—from early pregnancy tracking and routine
           check-ups to post-natal guidance—ensuring a safe, healthy journey for both mother and baby. </p>
-        <a href="#" class="service-link">Learn more &rarr;</a>
+        <a href="#" class="service-link" aria-disabled="true">Learn more &rarr;</a>
       </div>
 
       <!-- Service 3 -->
@@ -74,7 +67,7 @@
           Stay protected against preventable illnesses with safe, timely vaccines for all ages. Easily schedule routine
           immunizations, booster shots, and travel vaccines with certified healthcare professionals.
         </p>
-        <a href="#" class="service-link">Learn more &rarr;</a>
+        <a href="#" class="service-link" aria-disabled="true">Learn more &rarr;</a>
       </div>
 
       <div class="service-card">
@@ -83,7 +76,7 @@
           Skip the queue with fast-tracked consultations, comprehensive geriatric evaluations, and dedicated support
           tailored to the unique health and mobility needs of older adults.
         </p>
-        <a href="#" class="service-link">Learn more &rarr;</a>
+        <a href="#" class="service-link" aria-disabled="true">Learn more &rarr;</a>
       </div>
 
       <div class="service-card">
@@ -91,7 +84,7 @@
         <p class="service-description">
           Request and receive official, verified medical certificates online.
         </p>
-        <a href="#" class="service-link">Learn more &rarr;</a>
+        <a href="#" class="service-link" aria-disabled="true">Learn more &rarr;</a>
       </div>
 
     </div>
@@ -103,18 +96,18 @@
 
       <!-- Brand & Socials -->
       <div class="footer-brand">
-        <a href="#" class="footer-logo">HealthHub</a>
+        <a href="home.html" class="footer-logo">HealthHub</a>
         <p>Empowering individuals and communities by making quality healthcare accessible, transparent, and effortlessly
           manageable.</p>
         <div class="social-links" style="margin-top: 1.25rem;">
-          <a href="https://instagram.com target=" _blank" rel="noopener noreferrer" class="social-icon"
-            aria-label="Instagram"><img src="svg/logo_insta.svg"></a>
-          <a href="https://Facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon"
-            aria-label="Facebook"><img src="svg/logo_facebook.svg"></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon"
+            aria-label="Instagram"><img src="svg/logo_insta.svg" alt=""></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon"
+            aria-label="Facebook"><img src="svg/logo_facebook.svg" alt=""></a>
           <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-icon"
-            aria-label="Tiktok"><img src="svg/logo_tiktok.svg"></a>
+            aria-label="TikTok"><img src="svg/logo_tiktok.svg" alt=""></a>
           <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon"
-            aria-label="YouTube"><img src="svg/logo_youtube.svg"></a>
+            aria-label="YouTube"><img src="svg/logo_youtube.svg" alt=""></a>
         </div>
       </div>
 
@@ -124,7 +117,7 @@
         <ul class="footer-links">
           <li><a href="home.html">Home</a></li>
           <li><a href="about_us.html">About Us</a></li>
-          <li><a href="products.html">Products</a></li>
+          <li><a href="products.html">Pharmacy</a></li>
           <li><a href="services.html">Services</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -135,15 +128,15 @@
         <h4>Contact Us</h4>
         <ul class="contact-info">
           <li>
-            <span class="icon">📍</span>
+            <span class="icon" aria-hidden="true">📍</span>
             <span>Bongbong, Pantukan, Davao de Oro</span>
           </li>
           <li>
-            <span class="icon">✉️</span>
+            <span class="icon" aria-hidden="true">✉️</span>
             <a href="mailto:alnhurlimpao743@gmail.com">alnhurlimpao743@gmail.com</a>
           </li>
           <li>
-            <span class="icon">📞</span>
+            <span class="icon" aria-hidden="true">📞</span>
             <a href="tel:+639911542476">09911542476</a>
           </li>
         </ul>
@@ -154,11 +147,8 @@
     <!-- Bottom Legal Bar -->
     <div class="footer-bottom">
       <p>&copy; 2026 HealthHub. All rights reserved.</p>
-      <div class="footer-legal">
-        <a href="#"> </a>
-        <a href="#"> </a>
-        <a href="#"> </a>
-      </div>
+      <!-- Add Privacy Policy / Terms links here when those pages exist:
+      <div class="footer-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a></div> -->
     </div>
   </footer>
 
