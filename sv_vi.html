@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- TODO: replace SERVICE NAME and the description -->
+  <title>Vaccination & Immunization | HealthHub</title>
+  <meta name="description" content="One-sentence summary of this service.">
+</head>
+
+<!--
+  HOW TO USE THIS TEMPLATE
+  1. Save a copy as sv_<name>.html (e.g. sv_vaccination.html).
+  2. Search for "TODO" and replace each placeholder.
+  3. Delete any section you don't need (FAQ, quick facts, etc.). Everything is optional except the hero.
+  4. Point the matching "Learn more" link in services.html at the new file.
+-->
+
+<body>
+  <nav class="nav" aria-label="Main">
+    <!-- Brand Logo -->
+    <div class="navbar-logo">
+      <a href="home.html">HealthHub</a>
+    </div>
+
+    <!-- Mobile Hamburger Toggle -->
+    <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Toggle menu" aria-controls="nav-links" aria-expanded="false">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+
+    <!-- Links -->
+    <ul class="nav-links" id="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about_us.html">About Us</a></li>
+      <li><a href="products.html">Pharmacy</a></li>
+      <li><a href="services.html" aria-current="page">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <script src="nav.js" defer></script>
+
+  <!-- ===== Hero ===== -->
+  <header class="hero">
+    <div class="hero-content">
+      <p class="breadcrumb"><a href="services.html">Services</a> / Vaccination & Immunization</p>
+      <h1 class="hero-title">Get Vaccinated and Immunized</h1>
+      <p class="hero-description">
+       Our Vaccination & Immunization service provides safe, hospital-grade preventive protection against serious infectious diseases across every stage of life. It is designed to protect infants, growing children, pregnant women, adults, and seniors—helping families and communities stay healthy and prevent disease outbreaks.
+      </p>
+      <div class="hero-actions">
+        <a href="contact.html" class="btn btn-primary">Book an Appointment</a>
+        <a href="services.html" class="btn btn-secondary">All Services</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <div class="image-card">
+        <!-- TODO: img/your-image.jpg + describe it in alt -->
+        <img src="img/your-image.jpg" alt="TODO: describe the image">
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== What's included ===== -->
+  <section class="sv-section" id="included">
+    <div class="section-header">
+      <h2>What's included</h2>
+    </div>
+    <ul class="sv-features">
+      <li class="sv-feature">
+        <h3>Routine Childhood & Infant Immunization</h3>
+      </li>
+      <li class="sv-feature">
+        <h3>Adult, Senior & Travel Vaccines</h3>
+      </li>
+      <li class="sv-feature">
+        <h3>Pre-Vaccination Screening & Digital Record Tracking</h3>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ===== Details + quick facts ===== -->
+  <section class="sv-section sv-section--tint" id="details">
+    <div class="sv-inner sv-split">
+      <div class="sv-prose">
+        <div class="section-header">
+          <h2>Who it's for</h2>
+        </div>
+        <ul class="sv-checklist">
+          <li>Parents of Newborns, Infants & School-Aged Children</li>
+          <li>Adults, Seniors & Expectant Mothers</li>
+          <li>Employees, Healthcare Workers & International Travelers</li>
+        </ul>
+      </div>
+
+  </section>
+
+
+  <!-- ===== FAQ (no JavaScript needed) ===== -->
+  <section class="sv-section" id="faq">
+    <div class="section-header">
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="sv-faq">
+     <details>
+        <summary>What should I bring to my vaccination appointment?</summary>
+        <p>Bring any previous immunization booklets, newborn records, or hospital vaccine certificates so our doctor can check which doses you have already received. Please also bring a valid ID, your HMO card (if applicable), and a list of any known allergies or current medications.</p>
+      </details>
+      <details>
+        <summary>What if my child missed a scheduled vaccine dose?</summary>
+        <p>You do not need to restart the entire vaccine series from the beginning. Book a catch-up consultation so our pediatrician can review your child's immunization record and create a safe, adjusted schedule to get them back on track.</p>
+      </details>
+      <details>
+        <summary>Are mild side effects normal after getting vaccinated?</summary>
+        <p>Yes. Mild soreness, redness, or swelling at the injection site, along with a low-grade fever or fatigue, are common signs that your body is building immunity and usually resolve within 1 to 2 days. Our team will advise you on simple comfort measures and when to reach out if symptoms persist.
+        </p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ===== Closing call to action ===== -->
+  <section class="sv-cta">
+    <div class="sv-cta-inner">
+      <div>
+        <h2>Ready to book?</h2>
+        <p>Send us a message and we'll confirm your schedule.</p>
+      </div>
+      <a href="contact.html" class="btn btn-primary">Book an Appointment</a>
+    </div>
+  </section>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+
+      <!-- Brand & Socials -->
+      <div class="footer-brand">
+        <a href="home.html" class="footer-logo">HealthHub</a>
+        <p>Empowering individuals and communities by making quality healthcare accessible, transparent, and effortlessly
+          manageable.</p>
+        <div class="social-links" style="margin-top: 1.25rem;">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon"
+            aria-label="Instagram"><img src="svg/logo_insta.svg" alt=""></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon"
+            aria-label="Facebook"><img src="svg/logo_facebook.svg" alt=""></a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-icon"
+            aria-label="TikTok"><img src="svg/logo_tiktok.svg" alt=""></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon"
+            aria-label="YouTube"><img src="svg/logo_youtube.svg" alt=""></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-column">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about_us.html">About Us</a></li>
+          <li><a href="products.html">Pharmacy</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-column">
+        <h4>Contact Us</h4>
+        <ul class="contact-info">
+          <li>
+            <span class="icon" aria-hidden="true">📍</span>
+            <span>Bongbong, Pantukan, Davao de Oro</span>
+          </li>
+          <li>
+            <span class="icon" aria-hidden="true">✉️</span>
+            <a href="mailto:alnhurlimpao743@gmail.com">alnhurlimpao743@gmail.com</a>
+          </li>
+          <li>
+            <span class="icon" aria-hidden="true">📞</span>
+            <a href="tel:+639911542476">09911542476</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom Legal Bar -->
+    <div class="footer-bottom">
+      <p>&copy; 2026 HealthHub. All rights reserved.</p>
+      <!-- Add Privacy Policy / Terms links here when those pages exist:
+      <div class="footer-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a></div> -->
+    </div>
+  </footer>
+
+</body>
+
+</html>

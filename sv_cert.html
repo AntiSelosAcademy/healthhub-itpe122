@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- TODO: replace SERVICE NAME and the description -->
+  <title>SERVICE NAME | HealthHub</title>
+  <meta name="description" content="One-sentence summary of this service.">
+</head>
+
+<!--
+  HOW TO USE THIS TEMPLATE
+  1. Save a copy as sv_<name>.html (e.g. sv_vaccination.html).
+  2. Search for "TODO" and replace each placeholder.
+  3. Delete any section you don't need (FAQ, quick facts, etc.). Everything is optional except the hero.
+  4. Point the matching "Learn more" link in services.html at the new file.
+-->
+
+<body>
+  <nav class="nav" aria-label="Main">
+    <!-- Brand Logo -->
+    <div class="navbar-logo">
+      <a href="home.html">HealthHub</a>
+    </div>
+
+    <!-- Mobile Hamburger Toggle -->
+    <button class="menu-toggle" id="mobile-menu" type="button" aria-label="Toggle menu" aria-controls="nav-links" aria-expanded="false">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+
+    <!-- Links -->
+    <ul class="nav-links" id="nav-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about_us.html">About Us</a></li>
+      <li><a href="products.html">Pharmacy</a></li>
+      <li><a href="services.html" aria-current="page">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <script src="nav.js" defer></script>
+
+  <!-- ===== Hero ===== -->
+  <header class="hero">
+    <div class="hero-content">
+      <p class="breadcrumb"><a href="services.html">Services</a> / SERVICE NAME</p>
+      <h1 class="hero-title">TODO: Service headline</h1>
+      <p class="hero-description">
+        TODO: Two sentences on what this service is and who it helps.
+      </p>
+      <div class="hero-actions">
+        <a href="contact.html" class="btn btn-primary">Book an Appointment</a>
+        <a href="services.html" class="btn btn-secondary">All Services</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <div class="image-card">
+        <!-- TODO: img/your-image.jpg + describe it in alt -->
+        <img src="img/your-image.jpg" alt="TODO: describe the image">
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== What's included ===== -->
+  <section class="sv-section" id="included">
+    <div class="section-header">
+      <h2>What's included</h2>
+    </div>
+    <ul class="sv-features">
+      <li class="sv-feature">
+        <h3>TODO: Feature one</h3>
+        <p>TODO: One or two sentences.</p>
+      </li>
+      <li class="sv-feature">
+        <h3>TODO: Feature two</h3>
+        <p>TODO: One or two sentences.</p>
+      </li>
+      <li class="sv-feature">
+        <h3>TODO: Feature three</h3>
+        <p>TODO: One or two sentences.</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ===== Details + quick facts ===== -->
+  <section class="sv-section sv-section--tint" id="details">
+    <div class="sv-inner sv-split">
+      <div class="sv-prose">
+        <div class="section-header">
+          <h2>Who it's for</h2>
+        </div>
+        <p>TODO: A short paragraph describing who should book this service.</p>
+        <ul class="sv-checklist">
+          <li>TODO: Good fit if&hellip;</li>
+          <li>TODO: Good fit if&hellip;</li>
+          <li>TODO: Good fit if&hellip;</li>
+        </ul>
+      </div>
+
+      <aside class="sv-facts" aria-label="Quick facts">
+        <h3>Quick facts</h3>
+        <dl>
+          <div>
+            <dt>Who can book</dt>
+            <dd>TODO: e.g. All ages</dd>
+          </div>
+          <div>
+            <dt>What to bring</dt>
+            <dd>TODO: e.g. Valid ID</dd>
+          </div>
+          <div>
+            <dt>Fee</dt>
+            <dd>TODO: e.g. Ask the clinic</dd>
+          </div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===== How it works (numbered because it is a real sequence) ===== -->
+  <section class="sv-section" id="how-it-works">
+    <div class="section-header">
+      <h2>How it works</h2>
+    </div>
+    <ol class="sv-steps">
+      <li class="sv-step">
+        <h3>TODO: First step</h3>
+        <p>TODO: What the patient does.</p>
+      </li>
+      <li class="sv-step">
+        <h3>TODO: Second step</h3>
+        <p>TODO: What happens next.</p>
+      </li>
+      <li class="sv-step">
+        <h3>TODO: Third step</h3>
+        <p>TODO: What they receive.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ===== Optional notice (use .success, .warning or .error for other tones) ===== -->
+  <section class="sv-section" style="padding-top:0">
+    <div class="infobox" role="note">
+      <span class="infobox-icon" aria-hidden="true">i</span>
+      <div class="infobox-content">
+        <strong class="infobox-title">TODO: Notice title</strong>
+        <p class="infobox-text">TODO: Anything patients should know before booking.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ (no JavaScript needed) ===== -->
+  <section class="sv-section" id="faq">
+    <div class="section-header">
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="sv-faq">
+      <details>
+        <summary>TODO: Question one?</summary>
+        <p>TODO: Answer.</p>
+      </details>
+      <details>
+        <summary>TODO: Question two?</summary>
+        <p>TODO: Answer.</p>
+      </details>
+      <details>
+        <summary>TODO: Question three?</summary>
+        <p>TODO: Answer.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ===== Closing call to action ===== -->
+  <section class="sv-cta">
+    <div class="sv-cta-inner">
+      <div>
+        <h2>Ready to book?</h2>
+        <p>Send us a message and we'll confirm your schedule.</p>
+      </div>
+      <a href="contact.html" class="btn btn-primary">Book an Appointment</a>
+    </div>
+  </section>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+
+      <!-- Brand & Socials -->
+      <div class="footer-brand">
+        <a href="home.html" class="footer-logo">HealthHub</a>
+        <p>Empowering individuals and communities by making quality healthcare accessible, transparent, and effortlessly
+          manageable.</p>
+        <div class="social-links" style="margin-top: 1.25rem;">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon"
+            aria-label="Instagram"><img src="svg/logo_insta.svg" alt=""></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-icon"
+            aria-label="Facebook"><img src="svg/logo_facebook.svg" alt=""></a>
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-icon"
+            aria-label="TikTok"><img src="svg/logo_tiktok.svg" alt=""></a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-icon"
+            aria-label="YouTube"><img src="svg/logo_youtube.svg" alt=""></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-column">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="home.html">Home</a></li>
+          <li><a href="about_us.html">About Us</a></li>
+          <li><a href="products.html">Pharmacy</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-column">
+        <h4>Contact Us</h4>
+        <ul class="contact-info">
+          <li>
+            <span class="icon" aria-hidden="true">📍</span>
+            <span>Bongbong, Pantukan, Davao de Oro</span>
+          </li>
+          <li>
+            <span class="icon" aria-hidden="true">✉️</span>
+            <a href="mailto:alnhurlimpao743@gmail.com">alnhurlimpao743@gmail.com</a>
+          </li>
+          <li>
+            <span class="icon" aria-hidden="true">📞</span>
+            <a href="tel:+639911542476">09911542476</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom Legal Bar -->
+    <div class="footer-bottom">
+      <p>&copy; 2026 HealthHub. All rights reserved.</p>
+      <!-- Add Privacy Policy / Terms links here when those pages exist:
+      <div class="footer-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a></div> -->
+    </div>
+  </footer>
+
+</body>
+
+</html>
