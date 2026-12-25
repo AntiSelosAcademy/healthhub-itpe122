@@ -13,13 +13,29 @@
 @font-face {
   font-family: "Roboto";
   font-style: normal;
-  src: url(ttf/roboto-v51-cyrillic_latin-regular.woff2) format("woff2");
+  font-display: swap;
+  src: url(ttf/roboto-v51-cyrillic_latin-600.woff2) format("woff2");
 }
 
 @font-face {
-  font-family: "Inter";
+  font-family: "DINish";
   font-style: normal;
-  src: url(ttf/inter-v21-latin-regular.woff2) format("woff2");
+  font-display: swap;
+  src: url(ttf/DINish-Regular.woff) format("woff2");
+}
+
+@font-face {
+  font-family: "DINish";
+  font-style: semi-bold;
+  font-display: swap;
+  src: url(ttf/DINish-SemiBold.woff) format("woff2");
+}
+
+@font-face {
+  font-family: "DINish";
+  font-style: italic;
+  font-display: swap;
+  src: url(ttf/DINish-SemiBoldItalic.woff) format("woff2");
 }
 
 /* 1. Tokens ------------------------------------------------ */
@@ -61,8 +77,8 @@
   --color-overlay-modal: rgba(13, 33, 55, 0.6);
 
   /* Type */
-  --font-body: "Roboto", "Segoe UI", Roboto, "Inter", system-ui, sans-serif;
-  --font-display: "Inter", "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Roboto", "Segoe UI", Roboto, "DINish", system-ui, sans-serif;
+  --font-display: "DINish", system-ui;
 
   /* Shape */
   --radius-sm: 0px;
@@ -872,6 +888,7 @@ h4 {
 .price-current {
   font-size: 1.35rem;
   font-weight: 700;
+  font-variant-numeric: tabular-nums;
   color: var(--color-text-heading);
 }
 
