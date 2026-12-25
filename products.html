@@ -1184,18 +1184,18 @@
         </div>
       </div>
 
-                       <div class="product-card">
+      <div class="product-card">
         <div class="product-image">
-          <img src="img/shop/002917__09513.1726554785.png" alt="Acetylsalicylic Acid 100 mg Mylan 30 tablets">
+          <img src="img/shop/Khrizcet.png" alt="Acetylsalicylic Acid 100 mg Mylan 30 tablets">
         </div>
         <div class="product-details">
-          <h3 class="product-title">Imodium 2mg </h3>
+          <h3 class="product-title">KHRIZCET Cetirizine 5mg / 5ml Syrup 60mL</h3>
           <div class="product-footer">
             <div class="product-price">
 			  <span class="price-unit">₱</span>
-              <span class="price-current">18</span>
+              <span class="price-current">60</span>
             </div>
-            <button onclick="addToCart('Imodium 2mg ', 18)" class="btn-cart" type="button">Add to Cart</button>
+            <button onclick="addToCart('KHRIZCET Cetirizine 5mg / 5ml Syrup 60mL', 60)" class="btn-cart" type="button">Add to Cart</button>
           </div>
         </div>
       </div>
@@ -1237,13 +1237,13 @@
           <img src="img/shop/91.png" alt="Acetylsalicylic Acid 100 mg Mylan 30 tablets">
         </div>
         <div class="product-details">
-          <h3 class="product-title">Betadine</h3>
+          <h3 class="product-title">BETADINE Povidone-Iodine 10.0% Solution 7.5ml</h3>
           <div class="product-footer">
             <div class="product-price">
 			  <span class="price-unit">₱</span>
-              <span class="price-current">40</span>
+              <span class="price-current">42</span>
             </div>
-            <button onclick="addToCart('Betadine', 40)" class="btn-cart" type="button">Add to Cart</button>
+            <button onclick="addToCart('BETADINE Povidone-Iodine 10.0% Solution 7.5ml', 42)" class="btn-cart" type="button">Add to Cart</button>
           </div>
         </div>
       </div>
@@ -1453,20 +1453,19 @@
         <div class="form-group">
           <label for="paymentMethod">Payment Method</label>
           <select id="paymentMethod">
-            <option value="clinic">Pay at Clinic / Cash</option>
-            <option value="gcash">GCash / Digital Wallet</option>
-            <option value="insurance">HMO / Health Insurance</option>
+            <option value="clinic">Cash on Delivery</option>
           </select>
         </div>
         <button type="submit" class="checkout-submit-btn">Confirm Order / Booking</button>
       </form>
     </div>
   </div>
+  <script src="auth.js"></script>
 
   <!-- Cart & Checkout Logic Script -->
   <script>
     let cart = [];
-
+try { cart = JSON.parse(localStorage.getItem('hh_cart')) || []; } catch { cart = []; }
     const cartOverlay = document.getElementById('cart-overlay');
     const cartDrawer = document.getElementById('cart-drawer');
     const openCartBtn = document.getElementById('open-cart-btn');
@@ -1513,7 +1512,9 @@
 
     // Update Cart UI
     function updateCartUI() {
+      try { localStorage.setItem('hh_cart', JSON.stringify(cart)); } catch {}
       cartCount.textContent = cart.reduce((total, item) => total + item.quantity, 0);
+      proceedCheckoutBtn.textContent = Auth.current() ? 'Proceed to Checkout' : 'Log in to Check Out';
 
       if (cart.length === 0) {
         cartItemsContainer.innerHTML = `<p class="cart-empty-msg">Your cart is currently empty.</p>`;
@@ -1548,23 +1549,24 @@
 
     // Checkout Modal Handling
     proceedCheckoutBtn.addEventListener('click', () => {
-      if (cart.length === 0) {
-        alert('Your cart is empty!');
-        return;
-      }
-      toggleCart(); // Close drawer
-      checkoutModalOverlay.classList.add('active');
-    });
+  if (cart.length === 0) {
+    alert('Your cart is empty!');
+    return;
+  }
+  if (!Auth.current()) {
+    // Cart is already saved, so it will be here when they come back
+    location.href = 'login.html?next=products.html';
+    return;
+  }
+  toggleCart(); // Close drawer
 
-    closeCheckoutBtn.addEventListener('click', () => {
-      checkoutModalOverlay.classList.remove('active');
-    });
+  // Prefill from the account
+  const u = Auth.current();
+  document.getElementById('fullName').value = u.name;
+  document.getElementById('email').value = u.email;
 
-    checkoutModalOverlay.addEventListener('click', (e) => {
-      if (e.target === checkoutModalOverlay) {
-        checkoutModalOverlay.classList.remove('active');
-      }
-    });
+  checkoutModalOverlay.classList.add('active');
+});
 
     document.addEventListener('keydown', (e) => {
       if (e.key !== 'Escape') return;
@@ -1573,14 +1575,21 @@
     });
 
     checkoutForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      alert('Thank you! Your health booking/order has been successfully submitted.');
-      cart = [];
-      updateCartUI();
-      checkoutModalOverlay.classList.remove('active');
-      checkoutForm.reset();
-    });
+  e.preventDefault();
+  if (!Auth.current()) {
+    location.href = 'login.html?next=products.html';
+    return;
+  }
+  alert('Thank you! order has been successfully submitted.');
+  cart = [];
+  updateCartUI();   // also clears the saved cart
+  checkoutModalOverlay.classList.remove('active');
+  checkoutForm.reset();
+});
+
+    updateCartUI();
   </script>
 
+  
 </body>
 </html>
